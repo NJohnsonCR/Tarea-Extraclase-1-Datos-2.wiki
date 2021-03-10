@@ -1,5 +1,5 @@
 
-## Code Used:
+## Code Used for Testing
 This was the code used in the main method for doing tests.
 
 ```c++
@@ -15,6 +15,10 @@ int main() {
     return 0;
 }
 ```
+
+## Code and Executions
+
+
 1. First the linked list instance was created, so this way we can add elements to the list and delete them.
 ```c++
 LinkedList *list = new LinkedList();
