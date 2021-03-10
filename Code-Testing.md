@@ -24,6 +24,7 @@ LinkedList *list = new LinkedList();
 list->addData(1);
 ```
 ![Add node 1](https://user-images.githubusercontent.com/60128330/110691895-54fa1b80-81ab-11eb-99a6-2f58588bafe1.png)
+
 3. 
 ![Add node 2](https://user-images.githubusercontent.com/60128330/110692100-9b4f7a80-81ab-11eb-8a9b-f858aae52604.png)
 4. 
