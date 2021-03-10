@@ -6,7 +6,8 @@
 
 ## Profesor: Antonio Gonzales Torres
 
-## Estudiante: Naheem Johnson 
+## Estudiante: 
+* Naheem Johnson 
 
 ## I primer semestre 2021
 
